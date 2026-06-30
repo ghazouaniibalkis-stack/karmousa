@@ -126,7 +126,7 @@ const username=document.querySelector('input[type="text"]');
 const email=document.querySelector('input[type="email"]');
 const phone=document.querySelector('input[type="tel"]');
 const password=document.querySelector('input[type="password"]');
-const chekbox=document.querySelector('input[type="chekbox"]');
+const checkBox=document.querySelector('input[type="checkbox"]');
 
 const usernameerr =document.getElementById("username-err");
 const emailerr =document.getElementById("email-err");
@@ -184,5 +184,13 @@ function validatepassword(){
         isValid = false;
     }
 }
+checkBox.addEventListener("change", function () {
 
+    if (checkBox.checked) {
+        password.type = "text";
+    } else {
+        password.type = "password";
+    }
+
+});
 
