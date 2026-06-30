@@ -1,0 +1,79 @@
+.c3 nav , .c3 img{
+    display: inline-block;
+    vertical-align: middle;
+  
+}
+nav{
+    margin-left: 80%;
+    word-spacing:50%;
+}
+header{
+    background-color: #E9C3E6;
+    padding:10px;
+    border-radius:8px;
+}
+td{ 
+    border: 10px solid black;
+}
+.a11{
+    width:500px;
+    height:500px;
+}
+.a11 img{
+    width:100%;
+margin:2px;
+height: auto;
+}
+.horizontal_container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    /* justify_content temchi ken fi row ma temchich  fi colone */
+}
+button{
+    border-radius:30%;
+    color: blueviolet;
+    width:20%;
+    font-size:90%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: bold;
+    background-color:rgb(216, 174, 181);
+    text-decoration:underline;
+
+}
+h3{
+    font-family: 'Times New Roman', Times, serif;
+}
+button:hover{
+    color: black;
+    
+}
+footer img{
+    width:10%;
+    height: auto;
+}
+footer{
+        background-color: #E9C3E6;
+       border-radius:8px;
+        padding:10px;
+}
+.f1 img, .f1 nav{
+     display: inline-block;
+    vertical-align: middle;
+
+
+}
+.container_block{
+  
+    margin-left: 50%;
+    word-spacing:50%;
+    display: flex;
+    flex-direction: column;
+
+
+}
+.f1 nav , .f1 img{
+    display: inline-block;
+    vertical-align: middle;
+  
+}
