@@ -61,7 +61,7 @@ form{
 font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
 }
 #z1  {
-    margin-right: 20px;
+    /* margin-left: 10px; */
    
 }
 #z2{
@@ -72,7 +72,7 @@ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
      margin-right: 22px; 
 }
 #z5{
-     margin-right: 28px;
+     margin-right: 6px;
 }
 #z6{
      margin-right: 10px;

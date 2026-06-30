@@ -122,3 +122,67 @@
 // console.log( 'The loop was executed ' + i + ' times' );
 
 // console.log(sum);
+const username=document.querySelector('input[type="text"]');
+const email=document.querySelector('input[type="email"]');
+const phone=document.querySelector('input[type="tel"]');
+const password=document.querySelector('input[type="password"]');
+const chekbox=document.querySelector('input[type="chekbox"]');
+
+const usernameerr =document.getElementById("username-err");
+const emailerr =document.getElementById("email-err");
+const phoneerr =document.getElementById("phone-err");
+const passworderr =document.getElementById("password-err");
+
+// =========================
+// Expressions régulières
+// =========================
+
+// Email
+const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+
+// Téléphone : exactement 8 chiffres
+const phoneRegex = /^\d{8}$/;
+
+// Mot de passe :
+// au moins 6 caractères
+// au moins une lettre
+// au moins un chiffre
+// au moins un caractère spécial
+const passwordRegex =
+/^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&]).{6,}$/;
+
+function registre(){
+validateusername();
+validateEmail();
+validatetel();
+validatepassword();
+}
+
+function validateusername(){
+    if(username.value.length < 3 ){
+        usernameerr.textContent="user name must contain at least 3 characters"
+console.log('hhh')
+    }
+}
+function validateEmail(){
+     if (!emailRegex.test(email.value)) {
+        emailerr.textContent = "Invalid email address.";
+        isValid = false;
+    }
+}
+function validatetel(){
+    if (!phoneRegex.test(phone.value.trim())) {
+        phoneerr.textContent =
+            "Phone number must contain exactly 8 digits.";
+        isValid = false;
+}}
+function validatepassword(){
+    if (!passwordRegex.test(password.value)) {
+        passworderr.textContent =
+            "Password must contain at least 6 characters, one letter, one number and one special character.";
+        isValid = false;
+    }
+}
+
+

@@ -29,24 +29,33 @@
                
                </div>
                 <div class=" cont">
-                <label  id="z1" >NOM</label>
+                <label  id="z1" >user name</label>
                 <input type="text" placeholder="nom">
+                <span id="username-err"></span>
                 </div>
 
                   <div class=" cont">
-                <label id="z2">prénom</label>
-                <input type="text" placeholder="prénom" >
+                <label id="z2">phone</label>
+                <input type="tel" placeholder="+216" >
+                <span id="phone-err"></span>
                 </div>
 
 
                  <div class=" cont">
                 <label id="z4" >email</label>
                 <input type="email" placeholder="email" >
+                <span id="email-err"></span>
+
                 </div>
 
                     <div class=" cont">
-                <label  id="z5">TEL</label>
-                <input type="tel" placeholder="+216" >
+                <label  id="z5">password</label>
+                <input type="password"  >
+                <div>
+                    <input type="checkbox">
+                    <label id="check-label">show password</label>
+                </div>
+                <span id="password-err"></span>
                 </div>
                 <div class=" cont">
                 <label id="z6" >VILLE</label>
@@ -78,6 +87,7 @@
                     
 
                 </select>
+                <span id="ville-err"></span>
                 </div>
 
                 <div class=" cont">
@@ -99,7 +109,7 @@
                 </div>
                 <div class=" cont">
                     <input type="reset" id="no" >
-                    <input type="submit" type="valider" id="yes">
+                    <button onclick="registre()" type="button">valider</button>
                 </div>
                
 
